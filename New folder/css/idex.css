@@ -1,0 +1,279 @@
+/* Basic Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Hind', sans-serif;
+    background: #f5eee0;
+    text-align: center;
+    color: #333;
+}
+
+/* Header */
+
+header {
+    background: #173e50;
+    color: gold;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+header p {
+    color: white;
+    font-size: 20px;
+}
+
+/* Navigation */
+
+nav {
+    background: #333;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+/* All Sections */
+
+section {
+    padding: 40px 20px;
+}
+
+h2 {
+    color: #17445a;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* Home Image */
+
+.main-img {
+    width: 85%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 20px;
+}
+
+/* Button */
+
+button {
+    background: #17445a;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: goldenrod;
+    color: black;
+}
+
+/* About Section */
+
+#about {
+    background: #e9dfcd;
+}
+
+.about-img {
+    width: 65%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+/* Gallery Section */
+
+#gallery {
+    background: #f5eee0;
+}
+
+.collage {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 180px;
+    gap: 15px;
+    width: 90%;
+    margin: auto;
+}
+
+/* Gallery Images */
+
+.photo {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.photo:hover img {
+    transform: scale(1.12);
+    filter: brightness(65%);
+}
+
+/* Different Sizes */
+
+.big {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.wide {
+    grid-column: span 2;
+}
+
+/* Hover Tags */
+
+.tag {
+    position: absolute;
+    bottom: -50px;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+    background: rgba(15, 45, 60, 0.85);
+    color: white;
+    font-size: 17px;
+    transition: 0.4s;
+}
+
+.photo:hover .tag {
+    bottom: 0;
+}
+
+/* History */
+
+#history {
+    background: #e9dfcd;
+}
+
+.history-img {
+    width: 70%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Contact */
+
+#contact {
+    padding: 50px;
+}
+
+/* Footer */
+
+footer {
+    background: #173e50;
+    color: white;
+    padding: 35px 15px;
+    margin-top: 30px;
+}
+
+footer h2 {
+    color: gold;
+}
+
+.social-links {
+    margin: 25px;
+}
+
+.social-links a {
+    display: inline-block;
+    background: #b58b45;
+    color: white;
+    text-decoration: none;
+    padding: 10px 22px;
+    margin: 8px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: white;
+    color: #173e50;
+    transform: translateY(-5px);
+}
+
+.copyright {
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+/* Mobile Responsive */
+
+@media(max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .main-img {
+        width: 95%;
+        height: 250px;
+    }
+
+    .about-img,
+    .history-img {
+        width: 95%;
+        height: 230px;
+    }
+
+    .collage {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 140px;
+        width: 100%;
+    }
+
+    .big {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+
+    .wide {
+        grid-column: span 2;
+    }
+
+}
